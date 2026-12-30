@@ -1,19 +1,28 @@
-# Scrimba Practice Apps
+# JavaScript Practice Apps
 
-This repository contains various small apps and projects built while learning JavaScript through Scrimba.
+A collection of small front-end exercises and applications created while learning JavaScript through Scrimba and independent practice.
 
-## Projects Included
-- Interactive web apps
-- JavaScript practice exercises
-- DOM manipulation examples
+## Purpose
 
-## Technologies Used
+This repository records foundational JavaScript learning: building simple interfaces, responding to user interaction and connecting HTML, CSS and JavaScript.
+
+## Technologies
+
 - HTML5
 - CSS3
 - JavaScript
 
-## Status
-Ongoing — adding more apps as I progress!
+## Repository contents
 
-## Contact
-Email: stefandb910@gmail.com
+The repository currently includes a small station-related practice application and its supporting HTML, CSS, JavaScript and image assets.
+
+## What I practised
+
+- Selecting and updating DOM elements
+- Handling user interactions
+- Separating page structure, styling and behaviour
+- Iterating on small features while learning JavaScript
+
+## Project status
+
+Learning repository. Examples may reflect earlier stages of my development and are retained as a record of progress.
